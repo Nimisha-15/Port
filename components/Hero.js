@@ -5,7 +5,7 @@ import CountUp from "./CountUp";
 import { profile, stats } from "../data/portfolio";
 
 const stack = ["Next.js", "React", "TypeScript", "Node.js", "MongoDB", "AWS S3", "OpenAI API", "Tailwind"];
-const roles = ["Full-Stack Developer", "Next.js Engineer", "React Specialist", "AI / ML Builder"];
+const roles = ["Software Developer" ,"Full-Stack Developer", "Next.js Engineer", "React Specialist", "AI / ML Builder"];
 
 export default function Hero() {
   return (
